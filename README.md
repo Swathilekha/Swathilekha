@@ -4,6 +4,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/outcomes-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/outcomes-light.svg"><img src="assets/outcomes-light.svg" width="100%" alt="Outcomes: 94.6% accuracy, 3.8% EER, 25% faster APIs, 35% less manual work, 1000+ images, 1M+ views."></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg"><img src="assets/activity-light.svg" width="100%" alt="GitHub contributions in the last year"></picture>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg"><img src="assets/projects-light.svg" width="100%" alt="Projects"></picture>
 
 <p align="center">
